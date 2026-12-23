@@ -12,6 +12,8 @@ Here you'll find my journey through frontend development, full-stack systems, an
 
 **Make yourself at home, and explore what I'm building.**
 
+And don't forget to grab a cup of coffee, settle in, and take your time. ☕
+
 [Browse my repositories](https://github.com/blune-cyber?tab=repositories) · [See my project roadmap](#project-roadmap)
 
 ## What I'm building toward
