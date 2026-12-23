@@ -2,7 +2,17 @@
   <img src="assets/banner.svg" alt="B-Lune | Software Developer — Thoughtful interfaces. Practical software." width="100%" />
 </p>
 
-I’m a software developer who enjoys building beautiful, responsive interfaces and practical systems that solve real problems. I care about the details: how a product looks, how it feels to use, and how reliably it works.
+## Hey, I'm B-Lune 🌙
+
+I'm glad you found your way to my little corner of GitHub.
+
+I'm a software developer who loves the creative side of technology: turning an idea into something you can see, feel, and actually use. I enjoy quiet evenings, coffee, and exploring how people think. That curiosity finds its way into the software I want to build.
+
+Here you'll find my journey through frontend development, full-stack systems, and small tools that make everyday life a little easier. I'm building this collection one project at a time, with care for the little details.
+
+**Make yourself at home, and explore what I'm building.**
+
+[Browse my repositories](https://github.com/blune-cyber?tab=repositories) · [See my project roadmap](#project-roadmap)
 
 ## What I'm building toward
 
